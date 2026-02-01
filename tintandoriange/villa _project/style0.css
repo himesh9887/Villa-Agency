@@ -1,0 +1,184 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #fff;
+  }
+
+  /* .top-bar {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;   
+    color: #666;
+  }
+
+  .top-bar i {
+    color: #f35525;
+    margin-right: 5px;
+  }
+
+  .top-bar a {
+    color: #ccc;
+    transition: color 0.3s;
+  }
+
+  .top-bar a:hover {
+    color: #f35525;
+  }
+*/
+  .navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222 !important;
+  } 
+
+  .navbar-nav .nav-link {
+    color: #222 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s;
+  }
+
+  .navbar-nav .nav-link.active,
+  .navbar-nav .nav-link:hover {
+    color: #f35525 !important;
+  }
+
+  .visit-btn {
+    background-color: #222;
+    color: white;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: background-color 0.3s;
+  }
+
+  .visit-btn .icon {
+    background-color: #f35525;
+    padding: 8px;
+    border-radius: 50%;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .visit-btn:hover {
+    background-color: #444;
+  }
+
+  @media (max-width: 992px) {
+    .visit-btn {
+      margin-top: 10px;
+    }
+  }
+
+.Properties{
+    background-image: url(https://templatemo.com/templates/templatemo_591_villa_agency/assets/images/page-heading-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    width: 100%;
+}
+
+.Properties h1 {
+    color: #fff;
+    font-size: 3rem ;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 150px;
+  
+}
+
+
+/* 2 */
+.button-bank {
+    display: flex;
+    gap: 15px;
+    padding-left: 470px;
+    padding-top: 100px;
+  }
+  .button-bank button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #1e1e1e;
+    color: white;
+  }
+  .button-bank button.active {
+    background: #f35023; 
+    color: white;
+  }
+  .button-bank button:hover {
+    color: #f35023;
+  }
+
+
+  /* 3 */
+  .property-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background: #fff;
+  }
+  .property-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px 15px 0 0;
+  }
+  .tag {
+    display: inline-block;
+    background-color: #fde8e4;
+    color: #de4c2f;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+  .price {
+    color: #f35023;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 10px;
+  }
+  .info-line {
+    font-size: 14px;
+    margin-top: 5px;
+  }
+  .info-line span {
+    font-weight: bold;
+    color: #000;
+  }
+  .visit-btn {
+    margin-top: 15px;
+    background: #1e1e1e;
+    color: #fff;
+    border-radius: 25px;
+    padding: 8px 25px;
+    font-weight: 600;
+  }
+  
+
+  .pagination {
+    text-align: center;
+    margin-top: 30px;
+    padding-left: 600px;
+}
+.pagination a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+.pagination a:hover {
+    background-color: #ddd;
+}

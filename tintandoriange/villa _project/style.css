@@ -1,0 +1,468 @@
+body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #fff;
+    }
+
+    /* .top-bar {
+      background-color: #fff;
+      border-bottom: 1px solid #eee;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .top-bar i {
+      color: #f35525;
+      margin-right: 5px;
+    }
+
+    .top-bar a {
+      color: #ccc;
+      transition: color 0.3s;
+    }
+
+    .top-bar a:hover {
+      color: #f35525;
+    }
+*/
+    .navbar-brand {
+      font-size: 24px;
+      font-weight: bold;
+      color: #222 !important;
+    } 
+
+    .navbar-nav .nav-link {
+      color: #222 !important;
+      font-weight: 500;
+      margin-right: 15px;
+      transition: color 0.3s;
+    }
+
+    .navbar-nav .nav-link.active,
+    .navbar-nav .nav-link:hover {
+      color: #f35525 !important;
+    }
+
+    .visit-btn {
+      background-color: #222;
+      color: white;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 25px;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .visit-btn .icon {
+      background-color: #f35525;
+      padding: 8px;
+      border-radius: 50%;
+      margin-right: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .visit-btn:hover {
+      background-color: #444;
+    }
+
+    @media (max-width: 992px) {
+      .visit-btn {
+        margin-top: 10px;
+      }
+    }
+
+
+    /* hero section */
+    .carousel-item {
+        position: relative;
+        height: 88vh;
+      }
+      .carousel-item img {
+        object-fit: cover;
+        height: 100%;
+      }
+      .overlay-content {
+        position: absolute;
+        top: 50%;
+        left: 10%;
+        transform: translateY(-50%);
+        color: white;
+        max-width: 600px;
+      }
+      .location-tag {
+        background: white;
+        color: black;
+        display: inline-block;
+        padding: 5px 15px;
+        border-radius: 5px;
+        font-weight: 500;
+        margin-bottom: 20px;
+      }
+      .location-tag span {
+        color: #e63946; /* red for "Canada" */
+      }
+      .overlay-content h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+      @media (max-width: 768px) {
+        .overlay-content h1 {
+          font-size: 2rem;
+        }
+      }   
+
+
+      /* 2 */
+
+      .text-Featured h6 {
+        color: #f35525;
+        font-size: 1.2rem;
+      }
+  
+      .text-Featured h1 {
+        font-size: 3rem;
+        font-weight: 900;
+        color: #222;
+        padding-top: 30px;
+      }
+  
+      .rounded-image-container {
+        width: 100%;
+        padding: 10px;
+      }
+  
+      .rounded-custom {
+        border-radius: 20px;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        max-height: 70vh;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+  
+      .accordion-button {
+        font-weight: 600;
+        font-size: 1rem;
+      }
+  
+      .feature-box {
+        border-radius: 15px;
+        background: #fff;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        padding: 65px;
+        height: 450px; 
+      }
+      
+      .feature-box h5 {
+        color: #212529;
+        margin-bottom: 0;
+      }
+      
+      .feature-box small {
+        color: #6c757d;
+      }
+      
+      @media (max-width: 991px) {
+        .text-Featured h1 {
+          font-size: 2rem;
+        }
+      }
+      
+
+      .Video-View{
+        background-image: url(https://templatemo.com/templates/templatemo_591_villa_agency/assets/images/video-bg.jpg);
+        background-size: cover;
+        height: 500px;
+        width: 100%;
+      }
+
+      .videotext h5{
+        text-align: center;
+        color: #ff3c00;
+        font-size: 1.4rem;
+        font-weight: 100;
+        padding-top: 90px;
+
+      }
+      .videotext h1{
+        text-align: center;
+        font-size: 3rem;
+        color: #fff;
+        font-weight: 800;
+
+
+      }
+
+      .video-img {
+        background-image: url('https://templatemo.com/templates/templatemo_591_villa_agency/assets/images/video-frame.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 400px;
+        width: 67%;
+        margin-left: 230px;
+        margin-top: 80px;
+        position: relative;
+        border-radius: 15px; 
+      }
+      
+      .play-button {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: rgba(243, 85, 37, 0.7); 
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+      }
+      
+      .play-button img {
+        width: 30px;
+        height: 30px;
+      }
+      
+
+
+      .counter-box {
+        position: relative;
+        background: #fff3ef; 
+        border-radius: 15px;
+        padding: 40px 20px;
+        text-align: center;
+        height: 200px;
+        margin-top: 200px;
+      }
+      
+      .counter-box .circle {
+        position: absolute;
+        top: -15px;
+        right: -15px;
+        background: #f4552c; 
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .counter-number {
+        font-size: 40px;
+        font-weight: bold;
+        color: #f4552c;
+      }
+      .counter-label {
+        font-size: 18px;
+        font-weight: 600;
+        color: #212529;
+        margin-top: 10px;
+        line-height: 1.2;
+      }
+
+
+
+      /* section 4 */
+      .info-card {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        padding: 30px;
+      }
+      .info-card .info-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+      }
+      .info-card .info-item:last-child {
+        border-bottom: none;
+      }
+      .category-buttons .btn {
+        margin-right: 10px;
+        border-radius: 5px;
+        padding: 8px 20px;
+        font-weight: 600;
+      }
+      .category-buttons .btn.active {
+        background-color: #f4552c;
+        color: white;
+        border: none;
+      }
+      .category-buttons .btn:not(.active) {
+        background-color: #212529;
+        color: white;
+        border: none;
+      }
+      .schedule-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background-color: #212529;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: 0.3s;
+      }
+      .schedule-btn:hover {
+        background-color: #f4552c;
+        color: white;
+        text-decoration: none;
+      }
+      .schedule-btn i {
+        background: #f4552c;
+        padding: 8px;
+        border-radius: 50%;
+        color: white;
+        font-size: 18px;
+      }
+
+
+      .property-card {
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        overflow: hidden;
+      }
+     
+      .property-image {
+        border-radius: 15px 15px 0 0;
+        height: 250px;
+        object-fit: cover;
+        width: 100%;
+      }
+      .badge-luxury {
+        background-color: #f8d7c1;
+        color: #d67b36;
+        font-weight: 600;
+        padding: 5px 10px;
+        border-radius: 10px;
+        font-size: 14px;
+      }
+      .price {
+        color: #f35525;
+        font-weight: 700;
+        font-size: 20px;
+      }
+      .property-info span {
+        display: inline-block;
+        margin-right: 15px;
+        font-size: 14px;
+      }
+     
+      .visikt-btn {
+        background-color: rgb(0, 0, 0);
+        color: white;
+        border-radius: 30px;
+        padding: 8px 20px;
+        font-weight: 600;
+        margin-top: 15px;
+      }
+     
+
+      /* section 6 */
+      .Agents{
+        background-image: url(https://templatemo.com/templates/templatemo_591_villa_agency/assets/images/video-bg.jpg);
+        background-size: cover;
+        height: 490px;
+        width: 100%;
+
+      }
+
+      .Agentstext h6{
+        padding-top: 100px;
+        text-align: center;
+        color: #f35525;
+        font-size: 1.2rem;
+
+      }
+
+      .Agents h1{
+        text-align: center;
+        color: white;
+        font-size: 3rem;
+        font-weight: 500;
+      }
+
+      
+      .contact-container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+      }
+      
+      .map-form-section {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      
+      .map, .form {
+        flex: 1 1 45%;
+      }
+      
+      form {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      }
+      
+      form input, form textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+      
+      form button {
+        width: 100%;
+        background: #000;
+        color: #fff;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      
+      form button:hover {
+        background: #333;
+      }
+      
+      .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin-top: 30px;
+      }
+      
+      .info-box {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      }
+      
+      .info-box img {
+        background: #f2f2f2;
+        padding: 8px;
+        border-radius: 50%;
+      }
+      
+      .info-box p {
+        margin: 0;
+        font-size: 18px;
+        color: #333;
+      }
